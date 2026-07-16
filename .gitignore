@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Editor
+.vscode/
+
+# Dataset and private input images
+raw_data/
+dataset/
+input_images/
+
+# Model weights and training outputs
+*.pt
+runs/
+
+# Ultralytics dataset caches
+*.cache
+
+# System files
+Thumbs.db
+.DS_Store
